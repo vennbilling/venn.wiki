@@ -4,7 +4,7 @@ Clojure [currently supports](https://clojure.org/guides/install_clojure#java) al
 
 Using the Venn Agent as a library is not supported at this time.
 
-# Docker
+# Installing via Docker
 The preferred way to run the agent is via Docker. We have three tagged versions of our image:
 
 - `main` which refers to a snapshot of what is on the `main` branch. This tag is updated on ever PR merge, so use at your own risk.
@@ -21,7 +21,7 @@ Once you pulled the image, the agent can be started via `docker run` like so:
 docker run agent:TAG
 ```
 
-# Stand-alone JAR
+# Using the Stand-alone JAR
 A standalone `jar` file is also published to our [GitHub Package Registry](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-apache-maven-registry) and our Maven Central repository. Again, this jar is built for Java 17 only. We have both `SNAPSHOT` and release versions available.
 
 
