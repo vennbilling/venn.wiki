@@ -7,7 +7,7 @@ Using the Venn Agent as a library is not supported at this time.
 # Docker
 The preferred way to run the agent is via Docker. We have three tagged versions of our image:
 
-- `main` which refers to whatever is on `main`. This tag is updated on ever PR merge, so use at your own risk.
+- `main` which refers to a snapshot of what is on the `main` branch. This tag is updated on ever PR merge, so use at your own risk.
 - `latest` which refers to the latest release
 - A specific [SEMVER](https://semver.org/) that points to the current release
 
