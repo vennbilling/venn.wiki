@@ -4,5 +4,6 @@ Please note that this project is actively being developed and should be consider
 
 Read for more info:
 
+* [Overview](https://github.com/venn-billing/agent/wiki/Overview)
 * [Getting Started](https://github.com/venn-billing/agent/wiki/Getting-Started)
 
