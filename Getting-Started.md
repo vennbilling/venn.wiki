@@ -9,7 +9,7 @@ The preferred way to run the agent is via Docker. We have three tagged versions 
 
 - `main` which refers to a snapshot of what is on the `main` branch. This tag is updated on ever PR merge, so use at your own risk.
 - `latest` which refers to the latest release
-- A specific [SEMVER](https://semver.org/) that points to the current release
+- A specific [SEMVER](https://semver.org/) that points an individual release
 
 Images are currently pushed to the [GitHub Docker Registry](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry).
 
