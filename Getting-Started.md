@@ -24,6 +24,10 @@ docker run agent:TAG
 # Stand-alone JAR
 A standalone `jar` file is also published to our [GitHub Package Registry](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-apache-maven-registry) and our Maven Central repository. Again, this jar is built for Java 17 only. We have both `SNAPSHOT` and release versions available.
 
+
+#### ⚠️  **Heads up**: Our Maven Central repository is currently down. ⚠️ 
+
+
 Download the appropriate jar from our GitHub Package Registry or Maven Central. Once downloaded, you can run your jar like so:
 
 ```sh
