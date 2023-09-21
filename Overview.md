@@ -1,6 +1,6 @@
 # Why does this project exist?
 ## In the beginning...
-When engineers think about billing, two things usually come to mind: "no thanks" or "it's complicated". Despite the difference in opinions, both camps share the same belief that billing is complicated. Why is that?
+When engineers think about billing, two things usually come to mind: "no thanks" or "it's hard". Despite the difference in opinions, both camps share the same belief that billing is complicated. Why is that?
 
 Traditionally, saying "billing" triggers you to think about words like "invoicing" and "subscriptions" and "payments". We used to implement all these concepts in our application code and, if we were lucky, we could trigger a payment through some payment processor. If we weren't so lucky, you probably got to write [SWIFT](https://en.wikipedia.org/wiki/SWIFT) code (no, not the [Swift](https://developer.apple.com/swift/) you are thinking about). That mindset gave us the following model:
 
