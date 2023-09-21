@@ -36,7 +36,7 @@ The moral isn't about "and it just basically blew up". It is about Segment recog
 Venn believes the same story exists in billing. 
 
 ## A better billing model
-As we said, today you are forced to implement billing APIs in your application code to trigger billing logic. This can happen when a user signs up, a upgrade happens, or some bit of usage is incurred. You can get by with simple billing code but, eventually, your product grows and billing becomes "the thing no one wants to work on". Stripe can only help you so much and if your pricing model doesn't align with Stripe's domain model, you're in trouble. You might as well prepare to start implementing something like [Chargebee](https://www.chargebee.com/) or [Zuora](https://www.zuora.com/)). And that is a free ticket to "Two Billing Systems Land" that no one wants to go to. 
+As we said, today you are forced to implement billing APIs in your application code to trigger billing logic. This can happen when a user signs up, a upgrade happens, or some bit of usage is incurred. You can get by with simple billing code but, eventually, your product grows and billing becomes "the thing no one wants to work on". Stripe can only help you so much and if your pricing model doesn't align with Stripe's domain model, you're in trouble. You might as well prepare to start implementing something like [Chargebee](https://www.chargebee.com/) or [Zuora](https://www.zuora.com/). And that is a free ticket to "Two Billing Systems Land". You don't want to go there. 
 
 One of the greatest gifts Segment gave to the MarTech world was their [Spec](https://segment.com/docs/connections/spec/). Instead of calling something like `POST /v1/marketing/user/action/terrible/endpoint` with all the params (correctly configured, mind you), you could issue a `TRACK` call to Segment with params (of your choosing) in the payload. Segment, of course, does the heavy lifting to send the data to some downstream marketing tool.
 
@@ -44,9 +44,11 @@ We see same pattern in Observability. Datadog has a very big [REST API](https://
 
 Billing is no different than analytics or observability but it doesn't get treated like such. Analytics and Observability are built on the ideas of immutable events that happen over time. Yyou can't change an existing event, you can only issue a new one. Shouldn't billing follow the same rules versus being a giant ball of wax and exercises in state management? We believe it should. 
 
-Like StatsD or Segment, Venn defines a spec that engineers can adhere to manage billing. Anyone in your organization can define versioned schemas for these events and these events can trigger billing rules that are also defined. Eventually, changes are applied to your downstream billing vendors. Firing these events is no different than triggering a Segment TRACK call or a statsd `gauge` metric. It is purely instrumentation.
+Like StatsD or Segment, Venn defines a spec that engineers can adhere to manage billing using a system of events. Firing these events is no different than triggering a Segment TRACK call or a statsd `gauge` metric in your code. It is purely instrumentation. These events also are immutable because billing itself is built on immutable. That is also why we chose to use the bitemporal database [xtdb](https://www.xtdb.com/) and [Clojure](https://clojure.org/) for our implementation.
 
-Let's make billing less terrible. Together
+Anyone in your organization can define versioned schemas for these events and these events can trigger billing rules that are also defined. Eventually, changes are applied to your downstream billing vendors.
+
+Let's make billing less terrible. Together.
 
 # Why LGPL v3?
 
