@@ -18,6 +18,8 @@ Identify payloads look roughly like this
 }
 ```
 
+We recommend using your internal record's ID on the `identifier` field (such as `user.Id`)
+
 # Spec: Charge
 
 # Spec: Usage
