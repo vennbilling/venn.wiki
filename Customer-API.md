@@ -2,6 +2,28 @@ The Customer resource is an entity that can be associated to any billing [Event]
 
 ## Methods
 
+
+### GET `/v1/customers`
+Returns a paginated list of customers
+
+Response:
+```json
+{
+  "customers": [
+    {
+      "id": "abc",
+      "traits": {},
+      "identifier": "xyz" 
+    }
+  ]
+}
+
+```
+
+Status Codes:
+- 200
+- 401
+
 ### GET `/v1/customers/:id`
 Returns a customer. Can lookup by the internal ID or your `identifier`
 
