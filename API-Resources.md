@@ -1,1 +1,1 @@
-* Customer
+* [Customer](https://github.com/venn-billing/agent/wiki/Customer)
