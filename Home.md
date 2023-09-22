@@ -8,4 +8,4 @@ Read for more info:
 * [Getting Started](https://github.com/venn-billing/agent/wiki/Getting-Started)
 * [API Documentation](https://github.com/venn-billing/agent/wiki/API-Documenation)
   * [The Spec](https://github.com/venn-billing/agent/wiki/Spec)
-  * [Customer](https://github.com/venn-billing/agent/wiki/Customer)
+  * [Resources](https://github.com/venn-billing/agent/wiki/Resources)
