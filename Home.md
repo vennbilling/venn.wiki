@@ -1,4 +1,4 @@
-Welcome to the official wiki of the Venn Billing agent. Our agent aims to simplify billing and pricing by favoring events over API calls to arbitrary vendors.
+Welcome to the official wiki of the Venn Billing agent. Our agent aims to simplify billing and pricing by favoring events over API calls to arbitrary vendors and by making these events easily auditable.
 
 Please note that this project is actively being developed and should be considered in alpha.
 
