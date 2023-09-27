@@ -23,7 +23,7 @@ Identify payloads look roughly like this
 
 We recommend using your internal record's ID on the `identifier` field (such as `user.Id`). 
 
-The `billing_provider` field contains the necessary metadata to link your agent to you billing provider. Venn needs this information so customers can be charged appropriately with your provider. Venn, itself, is not a payment processor and will never store payment information.
+The `billing_provider` field contains the necessary metadata to link this Customer to your billing provider's customer. Venn needs this information so we can charge the customer with your provider. Venn, itself, is not a payment processor and will never store payment information.
 
 # Spec: Charge
 
