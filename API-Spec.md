@@ -13,7 +13,7 @@ Identify payloads look roughly like this
 {
   "traits": {
     "name": "Venn",
-    "internal_id": 1
+    "tier": "enterprise"
   },
   "identifier": "97980cfea0067",
   "billing_provider": {
