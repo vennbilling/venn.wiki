@@ -13,7 +13,8 @@ Response:
     {
       "id": "abc",
       "traits": {},
-      "identifier": "xyz" 
+      "identifier": "xyz",
+      "billing_provider": {}
     }
   ]
 }
@@ -32,7 +33,8 @@ Response:
 {
   "id": "abc",
   "traits": {},
-  "identifier": "xyz"
+  "identifier": "xyz",
+  "billing_provider": {}
 }
 ```
 
