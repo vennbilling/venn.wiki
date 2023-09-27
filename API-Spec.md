@@ -1,9 +1,11 @@
 # Spec: Identify
-At the core of Venn lies the Identify call. This call allows you to define a [Customer] and associate billing events. Customers automatically get assigned an `id` but they also include an `identifier` that you assign when calling Identify. You can also provide an optional set of traits about this customer.
+At the core of Venn lies the Identify call. This call allows you to define a [Customer] which can be associated to billing events. Customers automatically get assigned an `id` but they also include an `identifier` that you assign when calling Identify. This ID usually maps to your own system of record's id such as `user.id`. You can also provide an optional set of `traits` which serves as metadata for the Custoemr..
 
-Identifies can be called as early as when your Customer signs up for your product (usually this is stored as a `User` or `Team` record in your database). We recommend identifying a customer after you have collected payment information and configured them in your billing provider e.g. Stripe, Chargebee, etc. 
+Most importantly, Venn also needs to track what payment processor (e.g. Stripe) that this Customer is using. Because Venn, itself, is not a payment processor and will never store payment information, this helps link Venn and your payment processor. This information is stored in the `billing_provider` field and contains two keys: the `type` and the `identifier`. See the docs on [Billing Providers] for more details. 
 
-You can, if you like, choose to identify a customer before collecting payment information. This can be useful when a free-tier customer signs up. Once payment information is collected, simply issue a second Identify call to a Customer with the same "identifier" and the agent will update the `billing_provider` details.
+Identifies can be called as early as when your Customer signs up for your product (usually this is stored as a `User` or `Team` record in your database). We recommend identifying a customer after you have collected payment information and configured them in your billing provider. This will allow you to include this information in the `billing_provider` field as part of your Identify call.
+
+If you choose to identify a customer before collecting payment information, `billing_provider` details can be added at a later time. Simply issue a second Identify call to a Customer with the same "identifier" and include the `billing_provider` details. Venn will update the Customer appropriately.
 
 Identify payloads look roughly like this
 
@@ -20,10 +22,6 @@ Identify payloads look roughly like this
   }
 }
 ```
-
-We recommend using your internal record's ID on the `identifier` field (such as `user.Id`). 
-
-The `billing_provider` field contains the necessary metadata to link this Customer to your billing provider's customer. Venn needs this information so we can charge the customer with your provider. Venn, itself, is not a payment processor and will never store payment information.
 
 # Spec: Charge
 
