@@ -1,7 +1,9 @@
 # Spec: Identify
 At the core of Venn lies the Identify call. This call allows you to define a [Customer] and associate billing events. Customers automatically get assigned an `id` but they also include an `identifier` that you assign when calling Identify. You can also provide an optional set of traits about this customer.
 
-Identifies can be called as early as when your Customer signs up for your product (usually this is stored as a `User` or `Team` record in your database). We recommend identifying a customer after you have collected payment information and configured them in your billing provider e.g. Stripe, Chargebee, etc
+Identifies can be called as early as when your Customer signs up for your product (usually this is stored as a `User` or `Team` record in your database). We recommend identifying a customer after you have collected payment information and configured them in your billing provider e.g. Stripe, Chargebee, etc. 
+
+You can, if you like, choose to identify a customer before collecting payment information. This can be useful when a free-tier customer signs up. Once payment information is collected, simply issue a second Identify call to a Customer with the same "identifier" and the agent will update the `billing_provider` details.
 
 Identify payloads look roughly like this
 
