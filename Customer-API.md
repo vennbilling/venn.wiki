@@ -26,7 +26,7 @@ Status Codes:
 - 401
 
 ### GET `/v1/customers/:id`
-Returns a customer. Can lookup by the internal ID or your `identifier`
+Returns a customer. Can lookup by the `id` or `identifier`
 
 Response:
 ```json
