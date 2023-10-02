@@ -8,16 +8,14 @@ Returns a paginated list of customers
 
 Response:
 ```json
-{
-  "customers": [
-    {
-      "id": "abc",
-      "traits": {},
-      "identifier": "xyz",
-      "billing_provider": {}
-    }
-  ]
-}
+[
+  {
+    "id": "abc",
+    "traits": {},
+    "identifier": "xyz",
+    "billing_provider": {}
+  }
+]
 
 ```
 
