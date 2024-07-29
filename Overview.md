@@ -19,6 +19,12 @@ Stripe solves the right hand of the problem: payment processing. It also attempt
 
 Stripe took away (in a good way) all the nonsense around billing but it didn't solve every problem that the folks at Lago talked about in their blog post. Pricing changes are still difficult (you most likely are supporting legacy plans in your product) and engineers still need to keep track of when and what Stripe APIs are called. As an added loss, your billing data is no longer yours: it's Stripe's. Oh, and you probably still need to learn all the nuances of billing.
 
+
+## Vendor Wrappers Around Stripe
+
+![image](https://github.com/user-attachments/assets/d480f996-108f-4323-8ec5-db9ac9181712)
+
+
 ## The Segment Problem is Real
 If you've ever read the backstory about [Segment](https://segment.com/), it's worth a read. There is a key take away from the [article](https://venturebeat.com/business/how-segment-survived-its-brush-death-become-customer-data-management-unicorn/) that talks about why Segment was created 
 
