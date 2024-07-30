@@ -24,7 +24,7 @@ docker run agent:TAG
 ```
 
 # Using the Stand-alone JAR
-A standalone `jar` file is also published to our [GitHub Package Registry](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-apache-maven-registry).  Again, this jar is built for Java 17 only. We have both `SNAPSHOT` and release versions available.
+A standalone `jar` file is also published to our [GitHub Package Registry](https://github.com/venn-billing/agent/packages/1948406).  Again, this jar is built for Java 17 only. We have both `SNAPSHOT` and release versions available.
 
 
 Download the appropriate jar from our GitHub Package Registry. Once downloaded, you can run your jar like so:
