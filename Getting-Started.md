@@ -13,7 +13,7 @@ The preferred way to run the agent is via Docker. We have three tagged versions 
 - `latest` which refers to the latest release
 - A specific [SEMVER](https://semver.org/) that points an individual release
 
-Images are currently pushed to the [GitHub Docker Registry](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry).
+Images are currently pushed to our [GitHub Docker Registry](https://github.com/venn-billing/agent/pkgs/container/agent).
 
 To run the agent via Docker, first follow the instructions on [GitHub to pull the image](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry#pulling-container-images). Remember, the `main` tag points to whatever is on the `main` branch which could be unstable. The recommended tags are either `latest` or a specific release.
 
