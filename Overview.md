@@ -36,7 +36,8 @@ Thanks to these new tools, you end up with a model like this where your applicat
 
 But what lurks beneath is your revenue graph will eventually look like this:
 
-![image](https://github.com/user-attachments/assets/99c6feba-2f19-47f3-8d3a-64f2f52206d5)
+![image](https://github.com/user-attachments/assets/a3a67774-9993-4d27-b7bf-ad9106d36301)
+
 
 You saved time by hitching yourself to a vendor but now you will have a forever-tax of paying that vendor. And billing vendors are sticky. And when they raise their prices due to the ever increasing costs of cloud hosting, your business will pay the price.
 
