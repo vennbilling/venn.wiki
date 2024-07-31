@@ -18,7 +18,12 @@ Stripe solves the right hand of the problem: payment processing. It also attempt
 Stripe took away (in a good way) all the nonsense around billing but it didn't solve every problem that the folks at Lago talked about in their blog post. Pricing changes are still difficult (you most likely are supporting legacy plans in your product) and engineers still need to keep track of how, when and what Stripe APIs are called. As an added loss, your billing data is no longer yours: it's Stripe's
 
 ## Arrears-based billing
-In recent years, companies are under more pressure to produce better margins and advance charges don't cut it. You can charge your customers flat rates for seats all day but, eventually, your SaaS will scale and you have to generate revenue to cover the hosting / cloud costs. If we were to graph this out, it might look something like this:
+In recent years, companies are under more pressure to produce better margins and advance charges don't cut it. You can charge your customers flat rates for seats all day but, eventually, your SaaS will scale and you have to generate revenue to cover the hosting / cloud costs. As a fellow engineer we worked with also put it:
+
+> I think the tricky balancing act of startups is to get to an exit quickly before the company is crushed under the weight of the customer support load all the shoddy code has created.
+
+
+If we were to graph this out, it might look something like this:
 
 ![image](https://github.com/user-attachments/assets/55c8dcc8-3963-4779-8b8c-1d12aab3fac9)
 
