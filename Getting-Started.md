@@ -12,8 +12,17 @@ Clojure [currently supports](https://clojure.org/guides/install_clojure#java) al
 |17| ✅ | ❌ |
 21| ✅ | ✅  |
 
+## Docker with other LTS versions
+In the rare case you need to build a Docker image with a different version of Java, you can do so like this:
+
+```sh
+docker build --build-arg="JDK_VERSION=11" --build-arg="VENN_PROJECT=agent" . t agent:latest
+```
+
+## Non LTS versions of Java
 Non-LTS versions aren't supported at ths time. If you need to use one of those versions of Java, we recommend you clone the repo and generate the uberjars yourself.
 
+## Library Support
 Using the Venn Agent as a library is not supported at this time.
 
 # Installing via Docker
