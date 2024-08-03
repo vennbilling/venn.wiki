@@ -1,0 +1,1 @@
+> Much of this architecture is inspired by Netlfix's Atlas. See: https://github.com/Netflix/atlas
