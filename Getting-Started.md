@@ -50,5 +50,7 @@ A standalone release `jar` file is also included with every release and can be d
 Once downloaded, you can run your jar like so:
 
 ```sh
-java -jar target/agent-standalone.jar
+java -jar target/agent-0.0.x-SNAPSHOT.jar
 ```
+
+`SNAPSHOT` jars of `main` are not provided at this time.
