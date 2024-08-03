@@ -24,36 +24,9 @@ docker run agent:TAG
 ```
 
 # Using the Stand-alone JAR
-A standalone `jar` file is also published to our [GitHub Package Registry](https://github.com/venn-billing/agent/packages/1948406).  Again, this jar is built for Java 17 only. We have both `SNAPSHOT` and release versions available.
+A standalone release `jar` file is also included with every release and can be downloaded. We build the jar for all LTS versions of Java.
 
-
-Download the appropriate jar from our GitHub Package Registry. Once downloaded, you can run your jar like so:
-
-```sh
-java -jar target/agent-standalone.jar
-```
-
-## Other versions of Java
-If you need to target a different version of Java, you can download the source code and build a JAR file yourself.
-
-1. Download [babashka](https://babashka.org/) and confirm your installation works.
-2. Clone the repo and `git checkout` the appropriate release branch that you need.
-```sh
-git clone https://github.com/venn-billing/agent
-```
-3. Verify the version of Java you need is correct
-```sh
-java -version
-```
-4. Build the jar file using babashka `bb`.
-
-```sh
-bb uberjar
-```
-
-Your jar file will now be available in the `target` directory with the name `agent-standalone.jar`
-
-You can run your jar like so
+Once downloaded, you can run your jar like so:
 
 ```sh
 java -jar target/agent-standalone.jar
