@@ -53,4 +53,4 @@ Once downloaded, you can run your jar like so:
 java -jar agent-0.0.x.jar
 ```
 
-`SNAPSHOT` jars of `main` are not provided at this time.
+`SNAPSHOT` jars of `main` are also provided as part of the pre-release.
