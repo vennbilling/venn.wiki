@@ -12,6 +12,8 @@ Clojure [currently supports](https://clojure.org/guides/install_clojure#java) al
 |17| ✅ | ❌ |
 21| ✅ | ✅  |
 
+CI also runs against this matrix to verify LTS versions of java.
+
 ## Docker with other LTS versions
 In the rare case you need to build a Docker image with a different version of Java, you can do so like this:
 
