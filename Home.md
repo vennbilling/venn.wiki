@@ -9,4 +9,4 @@ Read for more info:
 * [API Documentation](https://github.com/venn-billing/agent/wiki/API-Documenation)
   * [The Spec](https://github.com/venn-billing/agent/wiki/API-Spec)
   * [Resources](https://github.com/venn-billing/agent/wiki/API-Resources)
-* [Venn Architecture](https://github.com/vennbilling/venn/wiki/Architecture)
+* [Architecture](https://github.com/vennbilling/venn/wiki/Architecture)
