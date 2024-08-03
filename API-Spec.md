@@ -25,4 +25,50 @@ Identify payloads look roughly like this
 
 # Spec: Charge
 
+The `CHARGE` event tells the billing system to record a charge. This is used when you need to make an advance charge.
+
+```json
+{
+  "type": "charge",
+  "customer_id": "abc",
+  "timestamp": "2022-01-01 00:00:00.000Z",
+  "event": "Seat Added",
+  "properties": {
+     "quantity": 1
+  }
+}
+```
+
+
 # Spec: Usage
+
+The `USAGE` event tells the billing system to record a quantity of usage. This is used when you need to bill in arrears.
+
+```json
+{
+  "type": "usage",
+  "customer_id": "abc",
+  "timestamp": "2022-01-01 00:00:00.000Z",
+  "event": "Bandwidth Used",
+  "properties": {
+     "quantity": 500
+  }
+}
+```
+
+# Spec: `REVERSE` 
+The `REVERSE` event tells the billing system to revert a `CHARGE`. The event provided will determine which operation is reversed. The quantity provided will be applied a negative value.
+
+If the charge or usage cannot be reversed (i.e. the `quantity` results in a negative value), the operation is a no-op
+
+```json
+{
+  "type": "reverse",
+  "customer_id": "abc",
+  "timestamp": "2022-01-01 00:00:00.000Z",
+  "event": "Seat Added",
+  "properties": {
+     "quantity": 1
+  }
+}
+```
