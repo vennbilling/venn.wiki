@@ -2,7 +2,7 @@ Venn is billing system that you can deploy on your own infrastructure. This all 
 
 The agent is a standalone application that can be easily configured to talk to billing vendors and databases. It is also the primary ingress for billing events. Written in [Clojure](https://clojure.org/index), it comes in two flavors: a Docker image or a standalone, pre-built [JAR](https://en.wikipedia.org/wiki/JAR_(file_format)) file.
 
-Clojure [currently supports](https://clojure.org/guides/install_clojure#java) all LTS version of Java. Those versions are currently Java 8, Java 11, and Java 17. We run CI again Java 11 and Java 17 but official releases of the agent only target Java 17. Java 8 is not supported at this time.
+Clojure [currently supports](https://clojure.org/guides/install_clojure#java) all LTS version of Java. Those versions are currently Java 8, Java 11, Java 17, and Java 21. We run CI again all LTS versions.
 
 Using the Venn Agent as a library is not supported at this time.
 
@@ -13,7 +13,7 @@ The preferred way to run the agent is via Docker. We have three tagged versions 
 - `latest` which refers to the latest release
 - A specific [SEMVER](https://semver.org/) that points an individual release
 
-Images are currently pushed to our [GitHub Docker Registry](https://github.com/venn-billing/agent/pkgs/container/agent).
+Images are currently pushed to our [GitHub Docker Registry](https://github.com/venn-billing/agent/pkgs/container/agent). They only target Java 21.
 
 To run the agent via Docker, first follow the instructions on [GitHub to pull the image](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry#pulling-container-images). Remember, the `main` tag points to whatever is on the `main` branch which could be unstable. The recommended tags are either `latest` or a specific release.
 
