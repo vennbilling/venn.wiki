@@ -56,10 +56,10 @@ The `USAGE` event tells the billing system to record a quantity of usage. This i
 }
 ```
 
-# Spec: `REVERSE` 
+# Spec: Reverse
 The `REVERSE` event tells the billing system to revert a `CHARGE`. The event provided will determine which operation is reversed. The quantity provided will be applied a negative value.
 
-If the charge or usage cannot be reversed (i.e. the `quantity` results in a negative value), the operation is a no-op
+If the charge  cannot be reversed (i.e. the `quantity` results in a negative value), the operation is a no-op
 
 ```json
 {
@@ -72,3 +72,5 @@ If the charge or usage cannot be reversed (i.e. the `quantity` results in a nega
   }
 }
 ```
+
+`USAGE` events cannot be reversed.
