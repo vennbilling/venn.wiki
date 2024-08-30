@@ -37,4 +37,5 @@ I am just one person with two kids, so I can't always dedicate time to Venn. But
   - [ ] Automatic Invoice generation
   - [ ] Invoice API
     - [ ] Show
-    
+- [ ] Venn Control
+  - [ ] Event Schema Registry
