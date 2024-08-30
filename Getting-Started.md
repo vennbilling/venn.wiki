@@ -1,4 +1,4 @@
-Venn is billing system that you can deploy on your own infrastructure. This all starts with the Venn Agent.
+Venn is billing system that you can deploy on your own infrastructure. This is done by a combo of two primary services: Venn Agent and Venn Server.
 
 # Venn Agent
 
@@ -58,3 +58,5 @@ java -jar agent-0.0.x.jar
 `SNAPSHOT` jars of `main` are also provided as part of the pre-release.
 
 # Venn Server
+
+Coming soon!
