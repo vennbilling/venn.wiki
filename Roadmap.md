@@ -15,7 +15,7 @@ Building on that POC, Venn is in the process of becoming a reality. We are still
 I am just one person with two kids, so I can't always dedicate time to Venn. But it's a journey and we will get there.
 
 - [x] Migrate to polylith architecture
-- [ ] Venn Agent
+- [ ] Venn Agent ◀️ 
   - [x] IDENTIFY events
   - [ ] CHARGE events
   - [ ] USAGE events
