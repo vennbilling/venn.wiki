@@ -10,7 +10,7 @@ Taking that Rails app, we implemented step 1 in Clojure and proved it out this t
 
 # Current Roadmap
 
-Building on that POC, Venn is in the process of becoming a reality. We are still in the early stages, so check back here to see the status of the project.
+Building on that POC, Venn is in the process of becoming a reality. We are still in the early stages, so check back here to see the status of the project. This list is also constantly being updating.
 
 I am just one person with two kids, so I can't always dedicate time to Venn. But it's a journey and we will get there.
 
