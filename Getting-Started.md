@@ -6,7 +6,7 @@ Here is a brief overview of those services:
 |------------|---------------|---------|-----|
 | `com.vennbilling.agent` | Record events, Flush events to Venn Server | Your Infrastructure | Yes|
 | `com.vennbilling.server` | Event Persistent, Resource APIs, Invoicing, Billing Vendor Integration | Your Infrastructure | Yes |
-| `com.vennbilling.control` | Event Registry, UI to manage your own billing, company settings, users, licenses to Venn | Free Tier: Our Infrastructure, Paid Tiers: Our Infrastructure or Your Infrastructure | Free Tier: No, Paid Tiers: Yes | 
+| `com.vennbilling.control` | Event Registry, UI to manage your own billing, company settings, users, licenses to Venn | Free Tier: Our Infrastructure Paid Tiers: Our Infrastructure or Your Infrastructure | Free Tier: No Paid Tiers: Yes | 
 
 # Venn Agent
 
