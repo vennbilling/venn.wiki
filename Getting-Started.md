@@ -1,8 +1,10 @@
 Venn is billing system that you can deploy on your own infrastructure. This all starts with the Venn Agent.
 
+# Venn Agent
+
 The agent is a standalone application that can be easily configured to talk to billing vendors and databases. It is also the primary ingress for billing events. Written in [Clojure](https://clojure.org/index), it comes in two flavors: a Docker image or a standalone, pre-built [JAR](https://en.wikipedia.org/wiki/JAR_(file_format)) file.
 
-# Java Versions Supported
+## Java Versions Supported
 Clojure [currently supports](https://clojure.org/guides/install_clojure#java) all LTS version of Java (8,11,17,21). To stay in alignment, the artifacts we generate are as follows:
 
 |Java Version|Stand-alone JAR|Dockerfile|
@@ -27,7 +29,7 @@ Non-LTS versions aren't supported at ths time. If you need to use one of those v
 ## Library Support
 Using the Venn Agent as a library is not supported at this time.
 
-# Installing via Docker
+## Installing via Docker
 The preferred way to run the agent is via Docker. We have three tagged versions of our image:
 
 - `main` which refers to a snapshot of what is on the `main` branch. This tag is updated on ever PR merge, so use at your own risk.
@@ -44,7 +46,7 @@ Once you pulled the image, the agent can be started via `docker run` like so:
 docker run agent:TAG
 ```
 
-# Using the Stand-alone JAR
+## Using the Stand-alone JAR
 A standalone release `jar` file is also included with every release and can be downloaded. We build the jar for all LTS versions of Java.
 
 Once downloaded, you can run your jar like so:
@@ -54,3 +56,5 @@ java -jar agent-0.0.x.jar
 ```
 
 `SNAPSHOT` jars of `main` are also provided as part of the pre-release.
+
+# Venn Server
