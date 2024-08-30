@@ -68,3 +68,7 @@ java -jar agent-0.0.x.jar
 # Venn Server
 
 Coming soon!
+
+# Venn Control
+
+Coming soon!
