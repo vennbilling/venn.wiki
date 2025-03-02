@@ -3,7 +3,7 @@
 
 # Overview
 
-Shouting out to the [holy trinity from MMOs](https://kionay.medium.com/what-is-the-mmo-holy-trinity-85b800fabc3f), we have three primary roles for venn. We've also have embraced the [polylith](https://polylith.gitbook.io/polylith) architecture. That allows to control what [bases](https://polylith.gitbook.io/polylith/architecture/2.2.-base) we generate depending on what environment we are targeting. 
+Shouting out to the [holy trinity from MMOs](https://kionay.medium.com/what-is-the-mmo-holy-trinity-85b800fabc3f), we have three primary roles for venn. We've also have embraced the [polylith](https://polylith.gitbook.io/polylith) architecture. That allows to control what [bases](https://polylith.gitbook.io/polylith/architecture/2.2.-base) we generate depending on what environment we are targeting and focus more on the functionality of venn and less on what "base" exposes the functionality. 
 
 In production, venn generates three bases.
 
