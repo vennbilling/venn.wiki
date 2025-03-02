@@ -7,7 +7,9 @@ Shouting out to the [holy trinity from MMOs](https://kionay.medium.com/what-is-t
 
 In [development](https://polylith.gitbook.io/polylith/architecture/2.4.-development), where you need to focus on iterations and developer productivity, there is only one state: the venn monolith.
 
-In production, venn generates three bases:
+In production, venn generates three bases.
+
+## The trinity
 
 ### com.vennbilling.agent
 
