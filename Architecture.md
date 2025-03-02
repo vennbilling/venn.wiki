@@ -5,8 +5,6 @@
 
 Shouting out to the [holy trinity from MMOs](https://kionay.medium.com/what-is-the-mmo-holy-trinity-85b800fabc3f), we have three primary roles for venn. We've also have embraced the [polylith](https://polylith.gitbook.io/polylith) architecture. That allows to control what [bases](https://polylith.gitbook.io/polylith/architecture/2.2.-base) we generate depending on what environment we are targeting. 
 
-In [development](https://polylith.gitbook.io/polylith/architecture/2.4.-development), where you need to focus on iterations and developer productivity, there is only one state: the venn monolith.
-
 In production, venn generates three bases.
 
 ## The trinity
@@ -23,5 +21,9 @@ Backend to process data. The server is responsible for storing billing data, exp
 
 The control-plane service that drives the backend and APIs to power the UI through both its own database and the server. Consumes server APIs when billing data is incolved
 
-# What about the UI?
+## The monolith
+
+In [development](https://polylith.gitbook.io/polylith/architecture/2.4.-development), where you need to focus on iterations and developer productivity, there is only one state: the venn monolith. It is a combination of all three services.
+
+## The Fourth Leg: The UI
 As of February 2025, we haven't settled on a UI architecture yet. More on this soon!
