@@ -5,7 +5,7 @@ At a high level, the agent has two jobs:
 1. Receive billing events from clients
 2. Flush events to Venn Server.
 
-The Agent's architecture was heavily inspired by [statsd](https://github.com/statsd/statsd?tab=readme-ov-file) as a lightweight system. We can visualize the Agent's architecture like so:
+The Agent's architecture was heavily inspired by [statsd](https://github.com/statsd/statsd?tab=readme-ov-file) as a lightweight system. We can visualize the architecture like so:
 
 ![Agent drawio](https://github.com/user-attachments/assets/e65f62e0-f9ac-4a3d-b02e-bf25abf649e7)
 
@@ -18,7 +18,17 @@ Whenever you trigger one of the [spec calls](https://github.com/vennbilling/venn
 ## Durability
 The agent, like statsd, currently maintains a buffer of events in a [SQLite](https://www.sqlite.org/). These events are held until they have been flushed successfully be it via a message bus like Kafka or even to Venn Server directly. Events are also stored chronologically.
 
+When the agent restarts, such as a deployment, the SQLite database remains intact and the agent can resume from where it left off.
+
 There are no plans to support other durability storage options like S3 or NoSQL.
+
+## Event -> Flush Cycle
+The agent maintains a simple schedule while it runs:
+
+1. Receive events and store them in `agent.db`
+2. On a configurable cadence, find all events in the db up to a certain timestamp and attempt to flush them to some backend like a message buss or Venn server directly.
+3. If the event was successfully flushed, the event is marked for deletion.
+4. On another configurable cadence, events marked for deletion are deleted from the SQLite database.
 
 ## Deployment Process
 
