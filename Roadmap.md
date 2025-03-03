@@ -10,32 +10,4 @@ Taking that Rails app, we implemented step 1 in Clojure and proved it out this t
 
 # Current Roadmap
 
-Building on that POC, Venn is in the process of becoming a reality. We are still in the early stages, so check back here to see the status of the project. This list is also constantly being updating.
-
-I am just one person with two kids, so I can't always dedicate time to Venn. But it's a journey and we will get there.
-
-- [x] Migrate to polylith architecture
-- [ ] Venn Agent ◀️ 
-  - [x] IDENTIFY events
-  - [ ] CHARGE events
-  - [ ] USAGE events
-  - [ ] REVERSE events
-  - [ ] Persist events in local sqlite instance
-  - [ ] Flush events to Venn Server
-- [ ] Venn Server
-  - [ ] Event Ingress
-  - [ ] XTDB Integration
-  - [ ] Customer API
-    - [ ] List
-    - [ ] Show
-    - [ ] Create
-  - [ ] Charge API
-    - [ ] Create
-    - [ ] List
-  - [ ] Subscriptions
-    - [ ] UPSERT from `CHARGE` events that are recur
-  - [ ] Automatic Invoice generation
-  - [ ] Invoice API
-    - [ ] Show
-- [ ] Venn Control
-  - [ ] Event Schema Registry
+The [Official Roadmap](https://github.com/orgs/vennbilling/projects/2/views/2) will be updated to reflect the status of the project as active work begins.
