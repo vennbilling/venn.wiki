@@ -9,7 +9,7 @@ In production, venn generates three bases. In development, we have a single base
 
 ## The trinity
 
-### com.vennbilling.agent
+### [com.vennbilling.agent](https://github.com/vennbilling/venn/wiki/Architecture:-Agent)
 
 Ingress for all billing event data. Using SQLite as a buffer, it eventually flushes data to the server
 
