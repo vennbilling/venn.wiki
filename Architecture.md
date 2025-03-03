@@ -3,7 +3,7 @@
 
 # Overview
 
-Shouting out to the [holy trinity from MMOs](https://kionay.medium.com/what-is-the-mmo-holy-trinity-85b800fabc3f), venn has three major components. And thanks to the [polylith](https://polylith.gitbook.io/polylith) architecture, we allows to control what [bases](https://polylith.gitbook.io/polylith/architecture/2.2.-base) we generate. 
+Shouting out to the [holy trinity from MMOs](https://kionay.medium.com/what-is-the-mmo-holy-trinity-85b800fabc3f), venn has three major components. And thanks to the [polylith](https://polylith.gitbook.io/polylith) architecture, we allows to control what [bases](https://polylith.gitbook.io/polylith/architecture/2.2.-base) we generate.
 
 In production, venn generates three bases. In development, we have a single base (known as the development project.
 
