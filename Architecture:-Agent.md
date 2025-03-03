@@ -9,6 +9,8 @@ The Agent's architecture was heavily inspired by [statsd](https://github.com/sta
 
 ![Agent drawio](https://github.com/user-attachments/assets/e65f62e0-f9ac-4a3d-b02e-bf25abf649e7)
 
+The agent runs in your infrastructure and only clients in your infrastructure can talk to the agent. It is not exposed to outside traffic.
+
 ## API endpoints
 
 Whenever you trigger one of the [spec calls](https://github.com/vennbilling/venn/wiki/API-Spec), you will be sending data to the agent. These are the only API endpoints the Agent exposes.
