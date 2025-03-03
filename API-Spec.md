@@ -1,5 +1,11 @@
+# Overview
+
+Venn has defined _four_ critical calls that your clients can issue. These are dubbed the "Spec" as they are the mechanism for sending data in your billing system. This was heavily inspired by [Segment's Spec](https://segment.com/docs/connections/spec/).
+
+The recipient of these events is the Venn Agent.
+
 # Spec: Identify
-At the core of Venn lies the `IDENTIFY` call. This call allows you to define a [Customer](https://github.com/venn-billing/agent/wiki/Customer-API) which can be associated to billing events. Customers automatically get assigned an `id` but they also include an `identifier` that you assign when calling Identify. This ID usually maps to your own system of record's id such as `user.id`. You can also provide an optional set of `traits` which serves as metadata for the Custoemr..
+At the core of Venn lies the `IDENTIFY` call. This call allows you to define a [Customer](https://github.com/venn-billing/agent/wiki/Customer-API) which can be associated to billing events. Customers automatically get assigned an `id` but they also include an `identifier` that you assign when calling Identify. This ID usually maps to your own system of record's id such as `user.id`. You can also provide an optional set of `traits` which serves as metadata for the Customer..
 
 Most importantly, Venn also needs to track what payment processor (e.g. Stripe) that this Customer is using. Because Venn, itself, is not a payment processor and will never store payment information, this helps link Venn and your payment processor. This information is stored in the `billing_provider` field and contains two keys: the `type` and the `identifier`. See the docs on [Billing Providers] for more details. 
 
