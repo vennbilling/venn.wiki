@@ -9,7 +9,7 @@ The Agent's architecture was heavily inspired by [statsd](https://github.com/sta
 
 ![Agent drawio](https://github.com/user-attachments/assets/e65f62e0-f9ac-4a3d-b02e-bf25abf649e7)
 
-The agent runs in your infrastructure and only clients in your infrastructure can talk to the agent. It is not exposed to outside traffic.
+The agent runs in your infrastructure  and only clients in your infrastructure can talk to the agent via a secure connection. It is not accessible to outside traffic.
 
 ## API endpoints
 
