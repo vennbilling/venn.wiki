@@ -11,3 +11,4 @@ Read for more info:
   * [The Spec](https://github.com/venn-billing/agent/wiki/API-Spec)
   * [Resources](https://github.com/venn-billing/agent/wiki/API-Resources)
 * [Architecture](https://github.com/vennbilling/venn/wiki/Architecture)
+  * [Agent Architecture](https://github.com/vennbilling/venn/wiki/Architecture:-Agent)
