@@ -1,6 +1,6 @@
 # Overview
 
-Venn has defined _four_ critical calls that your clients can issue. These are dubbed the "Spec" as they are the mechanism for sending data in your billing system. This was heavily inspired by [Segment's Spec](https://segment.com/docs/connections/spec/).
+Venn has defined _four_ critical calls that your clients can issue. These are dubbed the "Spec" as they are the mechanism for sending data in your billing system. This was heavily inspired by [Segment's Spec](https://segment.com/docs/connections/spec/). It is also designed to be the outline for interacting with Venn across all clients and libraries. If you know the Venn Spec, you can implement it in any language of your choosing.
 
 The recipient of these events is the Venn Agent.
 
