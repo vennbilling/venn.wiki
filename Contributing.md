@@ -15,7 +15,7 @@ Venn currently operates in a hybrid-like approach to open source development. Th
 
 The billing space demands stability. To ensure this, we chose to keep core feature work private. This gives us a space where we can iterate, get feedback from a smaller group and properly test before we let others know. And like any software project, be it open source or work, you can expect some code to never get merged. This can cause a lot of noise and we don't want to flood everyone's inboxes.
 
-To keep with the spirit of transparency, the private repo does not have GitHub issues enabled. All feature work is tracked by issues tied to Epics defined in the public repo. 
+To keep with the spirit of transparency, the private repo does not have GitHub issues enabled. All feature work is tracked by issues tied to Epics defined in the public repo. We also do not publish public releases from the development repo.
 
 Finally, things like bug fixes, dependency and security updates or overall maintenance improvements are also made in the public repo to promote maximum visibility. 
 
@@ -40,15 +40,21 @@ Yes! Anyone who chooses to sponsor this project can get read-only access. Once w
 > [!Warning]
 > Feature work must be backed by an epic and/or task in the public repo
 
-As we prepare for a new release, there will be a branch in the public repo that corresponds to the release. This will contain all the commits slated for the release.
+As we prepare for a new release, there will be a branch in the public repo that corresponds to the release. This will contain all the commits slated for the release. It will also be rebased, from time to time, with any other changes made to `main` in the public repo.
 
 1. Make a branch off of `main` from `vennbilling/venn-development`
 2. Implement your feature
 3. Open a PR to `main`
 4. After approval, merge your `PR`. This will also trigger a `latest` build of all docker containers for the `venn-development` namespace.
 5. Push your change the current release branch in `vennbilling/venn`
-6. Move on to the next release.
+6. Move on to the next task.
 
 Once the release is deemed feature complete, a code freeze will be implemented on the branch for final regression testing. Any new work, at this point, will be slated for the next release. Once the release branch is deemed stable, it will be merged into main and a new release branch will be made.
+
+---
+
+Ultimately, we can visualize development for Venn like so
+
+![image](https://github.com/user-attachments/assets/495f1865-1fa1-4e8e-b517-83615aab34ec)
 
 
