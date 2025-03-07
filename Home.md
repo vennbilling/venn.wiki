@@ -7,6 +7,7 @@ Read for more info:
 * [Overview](https://github.com/venn-billing/agent/wiki/Overview)
 * [Getting Started](https://github.com/venn-billing/agent/wiki/Getting-Started)
 * [Roadmap](https://github.com/vennbilling/venn/wiki/Roadmap)
+* [Contributing](https://github.com/vennbilling/venn/wiki/Contributing)
 * [API Documentation](https://github.com/venn-billing/agent/wiki/API-Documenation)
   * [The Spec](https://github.com/venn-billing/agent/wiki/API-Spec)
   * [Resources](https://github.com/venn-billing/agent/wiki/API-Resources)
