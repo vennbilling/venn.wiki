@@ -88,6 +88,6 @@ Anyone in your organization can define versioned schemas for these events and th
 
 Let's make billing less terrible. Together.
 
-# Why LGPL v3?
-
 # How can you contribute?
+
+Checkout the [contributing guide](https://github.com/vennbilling/venn/wiki/Contributing)
